@@ -1,0 +1,8 @@
+import axios from "axios";
+
+// get weather by lat/lon
+export const getWeather = async (lat, lon) => {
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=temperature_2m_max,temperature_2m_min,weathercode&timezone=auto`;
+  const { data } = await axios.get(url);
+  return data.daily; // gives daily max/min temps and weather code
+};

@@ -4,6 +4,9 @@ import { ThemeProvider } from './pages/ThemeContext';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
+import ItineraryBuilder from './pages/ItineraryBuilder';
+import MyItineraries from './pages/MyItineraries';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 function App() {
   return (
@@ -13,6 +16,8 @@ function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/itinerary-builder" element={<ItineraryBuilder />} />
+          <Route path="/my-itineraries" element={<MyItineraries />} />
         </Routes>
       </BrowserRouter>
     </ThemeProvider>
